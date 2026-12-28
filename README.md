@@ -5,7 +5,7 @@ Made on Kaggle, not made to be serious, just enjoy the binaries.
 Follow these given steps to make sure prerequisites are there if you want to train (for Linux only):
 ```
 sudo apt-get update
-sudo apt-get -y install git python3-pip gcc-10 g++-10 zlib1g zlib1g-dev ninja-build
+sudo apt-get -y install git python3-pip gcc-16 g++-16 zlib1g zlib1g-dev ninja-build # Any version post gcc/g++ 10
 pip3 install meson --break-system-packages
 pip -q install python-chess # Use only if you are using this package specifically
 ```
